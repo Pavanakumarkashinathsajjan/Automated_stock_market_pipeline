@@ -1,0 +1,248 @@
+2026-03-08 02:22:51,770 INFO - Task context logging is enabled
+2026-03-08 02:22:51,774 INFO - Loaded executor: SequentialExecutor
+2026-03-08 02:22:51,908 INFO - Starting the scheduler
+2026-03-08 02:22:51,911 INFO - Processing each file at most -1 times
+2026-03-08 02:22:51,936 INFO - Launched DagFileProcessorManager with pid: 45413
+2026-03-08 02:22:51,944 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 02:22:51,961 INFO - Configured default timezone UTC
+2026-03-08 02:27:52,238 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 02:32:52,328 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 02:37:52,417 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 09:06:59,116 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 09:12:01,652 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 09:17:01,786 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 09:22:10,904 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 09:27:10,997 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 09:32:11,050 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 09:35:41,359 INFO - Exiting gracefully upon receiving signal 15
+2026-03-08 09:35:42,534 INFO - Sending Signals.SIGTERM to group 45413. PIDs of all processes in the group: []
+2026-03-08 09:35:42,537 INFO - Sending the signal Signals.SIGTERM to group 45413
+2026-03-08 09:35:42,538 INFO - Sending the signal Signals.SIGTERM to process 45413 as process group is missing.
+2026-03-08 09:35:42,677 INFO - Sending Signals.SIGTERM to group 45413. PIDs of all processes in the group: []
+2026-03-08 09:35:42,679 INFO - Sending the signal Signals.SIGTERM to group 45413
+2026-03-08 09:35:42,681 INFO - Sending the signal Signals.SIGTERM to process 45413 as process group is missing.
+2026-03-08 09:35:42,683 INFO - Exited execute loop
+2026-03-08 23:42:02,663 INFO - Task context logging is enabled
+2026-03-08 23:42:02,665 INFO - Loaded executor: SequentialExecutor
+2026-03-08 23:42:02,728 INFO - Starting the scheduler
+2026-03-08 23:42:02,729 INFO - Processing each file at most -1 times
+2026-03-08 23:42:02,737 INFO - Launched DagFileProcessorManager with pid: 147253
+2026-03-08 23:42:02,739 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 23:42:02,743 INFO - Configured default timezone UTC
+2026-03-08 23:47:02,866 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 23:52:02,920 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-08 23:57:02,968 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:02:03,039 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:07:03,104 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:12:03,157 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:17:03,210 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:22:03,874 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:27:03,911 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:32:03,953 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:37:03,987 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:42:04,023 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:47:04,066 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:52:04,101 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 00:57:04,138 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 01:02:04,181 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 01:07:04,216 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 01:12:04,248 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 01:17:04,299 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 01:22:04,340 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 01:27:04,380 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 09:42:57,872 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 09:43:48,813 INFO - Exiting gracefully upon receiving signal 15
+2026-03-09 09:43:49,269 INFO - Sending Signals.SIGTERM to group 147253. PIDs of all processes in the group: []
+2026-03-09 09:43:49,269 INFO - Sending the signal Signals.SIGTERM to group 147253
+2026-03-09 09:43:49,270 INFO - Sending the signal Signals.SIGTERM to process 147253 as process group is missing.
+2026-03-09 09:43:49,284 INFO - Sending Signals.SIGTERM to group 147253. PIDs of all processes in the group: []
+2026-03-09 09:43:49,284 INFO - Sending the signal Signals.SIGTERM to group 147253
+2026-03-09 09:43:49,284 INFO - Sending the signal Signals.SIGTERM to process 147253 as process group is missing.
+2026-03-09 09:43:49,284 INFO - Exited execute loop
+2026-03-09 14:13:59,717 INFO - Task context logging is enabled
+2026-03-09 14:13:59,724 INFO - Loaded executor: SequentialExecutor
+2026-03-09 14:13:59,938 INFO - Starting the scheduler
+2026-03-09 14:13:59,944 INFO - Processing each file at most -1 times
+2026-03-09 14:13:59,980 INFO - Launched DagFileProcessorManager with pid: 113891
+2026-03-09 14:13:59,990 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 14:14:00,015 INFO - Configured default timezone UTC
+2026-03-09 14:16:07,035 INFO - Setting next_dagrun for stock_market_pipeline to 2026-03-09 00:00:00+00:00, run_after=2026-03-10 00:00:00+00:00
+2026-03-09 14:16:07,202 INFO - 2 tasks up for execution:
+	<TaskInstance: stock_market_pipeline.extract_stock_data scheduled__2026-03-08T00:00:00+00:00 [scheduled]>
+	<TaskInstance: stock_market_pipeline.extract_stock_data manual__2026-03-08T19:58:24+00:00 [scheduled]>
+2026-03-09 14:16:07,203 INFO - DAG stock_market_pipeline has 0/16 running and queued tasks
+2026-03-09 14:16:07,204 INFO - DAG stock_market_pipeline has 1/16 running and queued tasks
+2026-03-09 14:16:07,205 INFO - Setting the following tasks to queued state:
+	<TaskInstance: stock_market_pipeline.extract_stock_data scheduled__2026-03-08T00:00:00+00:00 [scheduled]>
+	<TaskInstance: stock_market_pipeline.extract_stock_data manual__2026-03-08T19:58:24+00:00 [scheduled]>
+2026-03-09 14:16:07,212 WARNING - cannot record scheduled_duration for task extract_stock_data because previous state change time has not been saved
+2026-03-09 14:16:07,213 WARNING - cannot record scheduled_duration for task extract_stock_data because previous state change time has not been saved
+2026-03-09 14:16:07,215 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='extract_stock_data', run_id='scheduled__2026-03-08T00:00:00+00:00', try_number=1, map_index=-1) to executor with priority 3 and queue default
+2026-03-09 14:16:07,216 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'extract_stock_data', 'scheduled__2026-03-08T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:16:07,218 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='extract_stock_data', run_id='manual__2026-03-08T19:58:24+00:00', try_number=1, map_index=-1) to executor with priority 3 and queue default
+2026-03-09 14:16:07,219 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'extract_stock_data', 'manual__2026-03-08T19:58:24+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:16:07,230 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'extract_stock_data', 'scheduled__2026-03-08T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:16:21,042 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'extract_stock_data', 'manual__2026-03-08T19:58:24+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:16:34,514 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='extract_stock_data', run_id='scheduled__2026-03-08T00:00:00+00:00', try_number=1, map_index=-1)
+2026-03-09 14:16:34,515 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='extract_stock_data', run_id='manual__2026-03-08T19:58:24+00:00', try_number=1, map_index=-1)
+2026-03-09 14:16:34,556 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=extract_stock_data, run_id=manual__2026-03-08T19:58:24+00:00, map_index=-1, run_start_date=2026-03-09 08:46:31.374670+00:00, run_end_date=2026-03-09 08:46:33.131056+00:00, run_duration=1.756386, state=success, executor_state=success, try_number=1, max_tries=1, job_id=5, pool=default_pool, queue=default, priority_weight=3, operator=PythonOperator, queued_dttm=2026-03-09 08:46:07.207491+00:00, queued_by_job_id=3, pid=114490
+2026-03-09 14:16:34,559 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=extract_stock_data, run_id=scheduled__2026-03-08T00:00:00+00:00, map_index=-1, run_start_date=2026-03-09 08:46:17.087966+00:00, run_end_date=2026-03-09 08:46:19.372231+00:00, run_duration=2.284265, state=success, executor_state=success, try_number=1, max_tries=1, job_id=4, pool=default_pool, queue=default, priority_weight=3, operator=PythonOperator, queued_dttm=2026-03-09 08:46:07.207491+00:00, queued_by_job_id=3, pid=114473
+2026-03-09 14:16:37,798 INFO - 2 tasks up for execution:
+	<TaskInstance: stock_market_pipeline.transform_stock_data scheduled__2026-03-08T00:00:00+00:00 [scheduled]>
+	<TaskInstance: stock_market_pipeline.transform_stock_data manual__2026-03-08T19:58:24+00:00 [scheduled]>
+2026-03-09 14:16:37,799 INFO - DAG stock_market_pipeline has 0/16 running and queued tasks
+2026-03-09 14:16:37,800 INFO - DAG stock_market_pipeline has 1/16 running and queued tasks
+2026-03-09 14:16:37,801 INFO - Setting the following tasks to queued state:
+	<TaskInstance: stock_market_pipeline.transform_stock_data scheduled__2026-03-08T00:00:00+00:00 [scheduled]>
+	<TaskInstance: stock_market_pipeline.transform_stock_data manual__2026-03-08T19:58:24+00:00 [scheduled]>
+2026-03-09 14:16:37,806 WARNING - cannot record scheduled_duration for task transform_stock_data because previous state change time has not been saved
+2026-03-09 14:16:37,807 WARNING - cannot record scheduled_duration for task transform_stock_data because previous state change time has not been saved
+2026-03-09 14:16:37,809 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='transform_stock_data', run_id='scheduled__2026-03-08T00:00:00+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2026-03-09 14:16:37,810 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'transform_stock_data', 'scheduled__2026-03-08T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:16:37,810 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='transform_stock_data', run_id='manual__2026-03-08T19:58:24+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2026-03-09 14:16:37,811 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'transform_stock_data', 'manual__2026-03-08T19:58:24+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:16:37,822 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'transform_stock_data', 'scheduled__2026-03-08T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:16:51,420 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'transform_stock_data', 'manual__2026-03-08T19:58:24+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:17:03,937 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='transform_stock_data', run_id='scheduled__2026-03-08T00:00:00+00:00', try_number=1, map_index=-1)
+2026-03-09 14:17:03,938 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='transform_stock_data', run_id='manual__2026-03-08T19:58:24+00:00', try_number=1, map_index=-1)
+2026-03-09 14:17:03,956 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=transform_stock_data, run_id=manual__2026-03-08T19:58:24+00:00, map_index=-1, run_start_date=2026-03-09 08:47:01.917113+00:00, run_end_date=2026-03-09 08:47:02.559921+00:00, run_duration=0.642808, state=success, executor_state=success, try_number=1, max_tries=1, job_id=7, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2026-03-09 08:46:37.803748+00:00, queued_by_job_id=3, pid=114550
+2026-03-09 14:17:03,958 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=transform_stock_data, run_id=scheduled__2026-03-08T00:00:00+00:00, map_index=-1, run_start_date=2026-03-09 08:46:49.200468+00:00, run_end_date=2026-03-09 08:46:50.016823+00:00, run_duration=0.816355, state=success, executor_state=success, try_number=1, max_tries=1, job_id=6, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2026-03-09 08:46:37.803748+00:00, queued_by_job_id=3, pid=114526
+2026-03-09 14:17:04,221 INFO - 2 tasks up for execution:
+	<TaskInstance: stock_market_pipeline.load_stock_data scheduled__2026-03-08T00:00:00+00:00 [scheduled]>
+	<TaskInstance: stock_market_pipeline.load_stock_data manual__2026-03-08T19:58:24+00:00 [scheduled]>
+2026-03-09 14:17:04,222 INFO - DAG stock_market_pipeline has 0/16 running and queued tasks
+2026-03-09 14:17:04,224 INFO - DAG stock_market_pipeline has 1/16 running and queued tasks
+2026-03-09 14:17:04,225 INFO - Setting the following tasks to queued state:
+	<TaskInstance: stock_market_pipeline.load_stock_data scheduled__2026-03-08T00:00:00+00:00 [scheduled]>
+	<TaskInstance: stock_market_pipeline.load_stock_data manual__2026-03-08T19:58:24+00:00 [scheduled]>
+2026-03-09 14:17:04,232 WARNING - cannot record scheduled_duration for task load_stock_data because previous state change time has not been saved
+2026-03-09 14:17:04,233 WARNING - cannot record scheduled_duration for task load_stock_data because previous state change time has not been saved
+2026-03-09 14:17:04,235 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='load_stock_data', run_id='scheduled__2026-03-08T00:00:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-03-09 14:17:04,236 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'load_stock_data', 'scheduled__2026-03-08T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:17:04,237 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='load_stock_data', run_id='manual__2026-03-08T19:58:24+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-03-09 14:17:04,238 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'load_stock_data', 'manual__2026-03-08T19:58:24+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:17:04,245 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'load_stock_data', 'scheduled__2026-03-08T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:17:17,144 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'load_stock_data', 'manual__2026-03-08T19:58:24+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-09 14:17:29,947 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='load_stock_data', run_id='scheduled__2026-03-08T00:00:00+00:00', try_number=1, map_index=-1)
+2026-03-09 14:17:29,948 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='load_stock_data', run_id='manual__2026-03-08T19:58:24+00:00', try_number=1, map_index=-1)
+2026-03-09 14:17:29,963 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=load_stock_data, run_id=manual__2026-03-08T19:58:24+00:00, map_index=-1, run_start_date=2026-03-09 08:47:27.717648+00:00, run_end_date=2026-03-09 08:47:28.464103+00:00, run_duration=0.746455, state=success, executor_state=success, try_number=1, max_tries=1, job_id=9, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-03-09 08:47:04.227846+00:00, queued_by_job_id=3, pid=114615
+2026-03-09 14:17:29,964 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=load_stock_data, run_id=scheduled__2026-03-08T00:00:00+00:00, map_index=-1, run_start_date=2026-03-09 08:47:14.743528+00:00, run_end_date=2026-03-09 08:47:15.709916+00:00, run_duration=0.966388, state=success, executor_state=success, try_number=1, max_tries=1, job_id=8, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-03-09 08:47:04.227846+00:00, queued_by_job_id=3, pid=114564
+2026-03-09 14:17:33,802 INFO - Marking run <DagRun stock_market_pipeline @ 2026-03-08 00:00:00+00:00: scheduled__2026-03-08T00:00:00+00:00, state:running, queued_at: 2026-03-09 08:46:07.007267+00:00. externally triggered: False> successful
+2026-03-09 14:17:33,804 INFO - DagRun Finished: dag_id=stock_market_pipeline, execution_date=2026-03-08 00:00:00+00:00, run_id=scheduled__2026-03-08T00:00:00+00:00, run_start_date=2026-03-09 08:46:07.062112+00:00, run_end_date=2026-03-09 08:47:33.804217+00:00, run_duration=86.742105, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-03-08 00:00:00+00:00, data_interval_end=2026-03-09 00:00:00+00:00, dag_hash=673ba5bf60fa86082ace5dfa0af55cf0
+2026-03-09 14:17:33,814 INFO - Setting next_dagrun for stock_market_pipeline to 2026-03-09 00:00:00+00:00, run_after=2026-03-10 00:00:00+00:00
+2026-03-09 14:17:33,828 INFO - Marking run <DagRun stock_market_pipeline @ 2026-03-08 19:58:24+00:00: manual__2026-03-08T19:58:24+00:00, state:running, queued_at: 2026-03-08 19:58:24.093952+00:00. externally triggered: True> successful
+2026-03-09 14:17:33,829 INFO - DagRun Finished: dag_id=stock_market_pipeline, execution_date=2026-03-08 19:58:24+00:00, run_id=manual__2026-03-08T19:58:24+00:00, run_start_date=2026-03-09 08:46:07.063110+00:00, run_end_date=2026-03-09 08:47:33.829329+00:00, run_duration=86.766219, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-03-07 19:58:24+00:00, data_interval_end=2026-03-08 19:58:24+00:00, dag_hash=673ba5bf60fa86082ace5dfa0af55cf0
+2026-03-09 14:19:00,477 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 14:24:00,609 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 14:56:51,147 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:01:51,181 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:06:51,261 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:11:51,342 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:16:51,430 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:21:51,508 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:26:51,582 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:31:51,657 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:36:51,753 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:41:51,827 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:46:51,930 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:51:52,025 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 15:56:53,835 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:01:53,930 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:06:54,011 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:11:54,097 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:16:54,179 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:21:54,270 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:26:57,715 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:31:57,854 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:36:57,976 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:41:58,083 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:46:59,169 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:52:00,772 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 16:57:00,878 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 17:02:00,970 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 18:02:56,094 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 18:07:56,129 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 18:12:56,208 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 18:17:57,363 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 18:22:58,215 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-09 18:27:58,307 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 09:52:50,097 INFO - Setting next_dagrun for stock_market_pipeline to 2026-03-10 00:00:00+00:00, run_after=2026-03-11 00:00:00+00:00
+2026-03-10 09:52:50,294 INFO - 1 tasks up for execution:
+	<TaskInstance: stock_market_pipeline.extract_stock_data scheduled__2026-03-09T00:00:00+00:00 [scheduled]>
+2026-03-10 09:52:50,296 INFO - DAG stock_market_pipeline has 0/16 running and queued tasks
+2026-03-10 09:52:50,297 INFO - Setting the following tasks to queued state:
+	<TaskInstance: stock_market_pipeline.extract_stock_data scheduled__2026-03-09T00:00:00+00:00 [scheduled]>
+2026-03-10 09:52:50,313 WARNING - cannot record scheduled_duration for task extract_stock_data because previous state change time has not been saved
+2026-03-10 09:52:50,319 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='extract_stock_data', run_id='scheduled__2026-03-09T00:00:00+00:00', try_number=1, map_index=-1) to executor with priority 3 and queue default
+2026-03-10 09:52:50,321 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'extract_stock_data', 'scheduled__2026-03-09T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-10 09:52:50,332 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'extract_stock_data', 'scheduled__2026-03-09T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-10 09:53:12,835 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='extract_stock_data', run_id='scheduled__2026-03-09T00:00:00+00:00', try_number=1, map_index=-1)
+2026-03-10 09:53:12,888 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=extract_stock_data, run_id=scheduled__2026-03-09T00:00:00+00:00, map_index=-1, run_start_date=2026-03-10 04:23:08.699589+00:00, run_end_date=2026-03-10 04:23:10.828651+00:00, run_duration=2.129062, state=success, executor_state=success, try_number=1, max_tries=1, job_id=10, pool=default_pool, queue=default, priority_weight=3, operator=PythonOperator, queued_dttm=2026-03-10 04:22:50.304004+00:00, queued_by_job_id=3, pid=144248
+2026-03-10 09:53:13,205 INFO - 1 tasks up for execution:
+	<TaskInstance: stock_market_pipeline.transform_stock_data scheduled__2026-03-09T00:00:00+00:00 [scheduled]>
+2026-03-10 09:53:13,207 INFO - DAG stock_market_pipeline has 0/16 running and queued tasks
+2026-03-10 09:53:13,208 INFO - Setting the following tasks to queued state:
+	<TaskInstance: stock_market_pipeline.transform_stock_data scheduled__2026-03-09T00:00:00+00:00 [scheduled]>
+2026-03-10 09:53:13,216 WARNING - cannot record scheduled_duration for task transform_stock_data because previous state change time has not been saved
+2026-03-10 09:53:13,218 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='transform_stock_data', run_id='scheduled__2026-03-09T00:00:00+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2026-03-10 09:53:13,220 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'transform_stock_data', 'scheduled__2026-03-09T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-10 09:53:13,241 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'transform_stock_data', 'scheduled__2026-03-09T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-10 09:53:27,316 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='transform_stock_data', run_id='scheduled__2026-03-09T00:00:00+00:00', try_number=1, map_index=-1)
+2026-03-10 09:53:27,337 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=transform_stock_data, run_id=scheduled__2026-03-09T00:00:00+00:00, map_index=-1, run_start_date=2026-03-10 04:23:24.626318+00:00, run_end_date=2026-03-10 04:23:25.528941+00:00, run_duration=0.902623, state=success, executor_state=success, try_number=1, max_tries=1, job_id=11, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2026-03-10 04:23:13.211727+00:00, queued_by_job_id=3, pid=144300
+2026-03-10 09:53:33,096 INFO - 1 tasks up for execution:
+	<TaskInstance: stock_market_pipeline.load_stock_data scheduled__2026-03-09T00:00:00+00:00 [scheduled]>
+2026-03-10 09:53:33,098 INFO - DAG stock_market_pipeline has 0/16 running and queued tasks
+2026-03-10 09:53:33,100 INFO - Setting the following tasks to queued state:
+	<TaskInstance: stock_market_pipeline.load_stock_data scheduled__2026-03-09T00:00:00+00:00 [scheduled]>
+2026-03-10 09:53:33,109 WARNING - cannot record scheduled_duration for task load_stock_data because previous state change time has not been saved
+2026-03-10 09:53:33,112 INFO - Sending TaskInstanceKey(dag_id='stock_market_pipeline', task_id='load_stock_data', run_id='scheduled__2026-03-09T00:00:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-03-10 09:53:33,113 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'load_stock_data', 'scheduled__2026-03-09T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-10 09:53:33,127 INFO - Executing command: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'load_stock_data', 'scheduled__2026-03-09T00:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py']
+2026-03-10 09:53:49,932 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='stock_market_pipeline', task_id='load_stock_data', run_id='scheduled__2026-03-09T00:00:00+00:00', try_number=1, map_index=-1)
+2026-03-10 09:53:49,960 INFO - TaskInstance Finished: dag_id=stock_market_pipeline, task_id=load_stock_data, run_id=scheduled__2026-03-09T00:00:00+00:00, map_index=-1, run_start_date=2026-03-10 04:23:46.773451+00:00, run_end_date=2026-03-10 04:23:48.019482+00:00, run_duration=1.246031, state=success, executor_state=success, try_number=1, max_tries=1, job_id=12, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-03-10 04:23:33.104041+00:00, queued_by_job_id=3, pid=144394
+2026-03-10 09:53:50,222 INFO - Marking run <DagRun stock_market_pipeline @ 2026-03-09 00:00:00+00:00: scheduled__2026-03-09T00:00:00+00:00, state:running, queued_at: 2026-03-10 04:22:50.068605+00:00. externally triggered: False> successful
+2026-03-10 09:53:50,226 INFO - DagRun Finished: dag_id=stock_market_pipeline, execution_date=2026-03-09 00:00:00+00:00, run_id=scheduled__2026-03-09T00:00:00+00:00, run_start_date=2026-03-10 04:22:50.158368+00:00, run_end_date=2026-03-10 04:23:50.225728+00:00, run_duration=60.06736, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-03-09 00:00:00+00:00, data_interval_end=2026-03-10 00:00:00+00:00, dag_hash=51afe3230ccd35723c16a1896d204e07
+2026-03-10 09:53:50,243 INFO - Setting next_dagrun for stock_market_pipeline to 2026-03-10 00:00:00+00:00, run_after=2026-03-11 00:00:00+00:00
+2026-03-10 09:54:29,471 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 09:59:30,331 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:04:30,408 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:09:30,511 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:14:30,636 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:19:30,730 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:24:30,815 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:29:30,916 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:34:31,007 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:39:31,120 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:44:31,201 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:49:31,431 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:54:32,052 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 10:59:32,368 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:04:32,468 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:09:32,553 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:14:33,238 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:19:33,339 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:24:33,369 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:29:33,409 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:34:33,452 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:39:33,520 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:44:33,597 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:49:33,650 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:54:33,728 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 11:59:33,832 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 12:04:33,852 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 12:09:33,911 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 12:14:33,948 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 13:04:36,080 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 13:09:36,362 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 13:14:36,423 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 13:19:37,191 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 13:24:37,258 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 13:29:37,309 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-03-10 13:33:06,127 INFO - Exiting gracefully upon receiving signal 15
+2026-03-10 13:33:06,651 INFO - Sending Signals.SIGTERM to group 113891. PIDs of all processes in the group: []
+2026-03-10 13:33:06,652 INFO - Sending the signal Signals.SIGTERM to group 113891
+2026-03-10 13:33:06,654 INFO - Sending the signal Signals.SIGTERM to process 113891 as process group is missing.
+2026-03-10 13:33:06,684 INFO - Sending Signals.SIGTERM to group 113891. PIDs of all processes in the group: []
+2026-03-10 13:33:06,684 INFO - Sending the signal Signals.SIGTERM to group 113891
+2026-03-10 13:33:06,685 INFO - Sending the signal Signals.SIGTERM to process 113891 as process group is missing.
+2026-03-10 13:33:06,685 INFO - Exited execute loop

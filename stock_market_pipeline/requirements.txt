@@ -1,0 +1,6 @@
+apache-airflow
+pandas
+yfinance
+mysql-connector-python
+sqlalchemy
+cryptography
